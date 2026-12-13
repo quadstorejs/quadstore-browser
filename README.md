@@ -15,10 +15,10 @@ engine, the [browser-level][1] backend for persistent storage via IndexedDB and
 
 | package              | version  |
 |----------------------|----------|
-| `quadstore`          | `15.4.1` |
-| `quadstore-comunica` | `6.3.1`  |
+| `quadstore`          | `16.0.1` |
+| `quadstore-comunica` | `7.1.2`  |
 | `browser-level`      | `3.0.0`  |
-| `rdf-data-factory`   | `2.0.2`  |
+| `rdf-data-factory`   | `2.1.0`  |
 
 The `static/index.html` page and associated `dist/main.js` script provide a
 small demonstration of how to use all of the above.
