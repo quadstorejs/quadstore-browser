@@ -15,7 +15,7 @@ engine, the [browser-level][1] backend for persistent storage via IndexedDB and
 
 | package              | version  |
 |----------------------|----------|
-| `quadstore`          | `16.0.1` |
+| `quadstore`          | `16.0.2` |
 | `quadstore-comunica` | `7.1.2`  |
 | `browser-level`      | `3.0.0`  |
 | `rdf-data-factory`   | `2.1.0`  |

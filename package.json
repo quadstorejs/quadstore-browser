@@ -31,7 +31,7 @@
   "devDependencies": {
     "browser-level": "3.0.0",
     "events": "^3.3.0",
-    "quadstore": "^16.0.1",
+    "quadstore": "^16.0.2",
     "quadstore-comunica": "^7.1.2",
     "rdf-data-factory": "^2.1.0",
     "typescript": "^7.0.2",
